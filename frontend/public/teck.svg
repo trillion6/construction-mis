@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <!-- Black swoosh -->
+  <path d="M40 355
+           C90 290 190 270 300 280
+           C390 288 455 260 490 240
+           L490 310
+           C430 355 330 390 210 390
+           C120 390 60 380 40 355 Z"
+        fill="#000"/>
+
+  <!-- Left Building -->
+  <path d="M155 315
+           L155 185
+           L205 155
+           L205 85
+           L275 35
+           L330 80
+           L330 315
+           L275 315
+           L275 145
+           L235 145
+           L235 315 Z"
+        fill="#0B8A36"/>
+
+  <!-- White opening -->
+  <path d="M235 315
+           L235 150
+           L275 150
+           L275 315 Z"
+        fill="#fff"/>
+
+  <!-- Right Building -->
+  <path d="M275 315
+           L275 195
+           L315 170
+           L365 200
+           L365 315 Z"
+        fill="#0B8A36"/>
+
+  <!-- White opening -->
+  <path d="M305 315
+           L305 215
+           L335 215
+           L335 315 Z"
+        fill="#fff"/>
+
+  <!-- Roof Left -->
+  <polygon points="205,85 275,35 355,95 330,95 275,55 205,85"
+           fill="#0B8A36"/>
+
+  <!-- Roof Right -->
+  <polygon points="315,170 365,200 405,215 355,215"
+           fill="#0B8A36"/>
+</svg>
