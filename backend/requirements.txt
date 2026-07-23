@@ -1,10 +1,6 @@
 fastapi
 uvicorn
-sqlalchemy
-psycopg2-binary
-pydantic
-google-generativeai
 python-dotenv
-pandas
-scikit-learn
-joblib
+sqlalchemy
+google-generativeai
+pydantic
